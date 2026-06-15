@@ -5,9 +5,5 @@
   tasks:
   - name: Instalar paquetes de desarrollo
     ansible.builtin.dnf:
-      name: "{{ item }}"
+      name: "{{ paquete }}"
       state: present
-    loop:
-    - git
-    - vim
-    - curl
