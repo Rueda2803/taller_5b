@@ -1,0 +1,13 @@
+---
+- name: Instalar paquetes necesarios
+  hosts: all
+  become: yes
+  tasks:
+  - name: Instalar paquetes de desarrollo
+    ansible.builtin.dnf:
+      name: "{{ item }}"
+      state: present
+    loop:
+    - git
+    - vim
+    - curl
